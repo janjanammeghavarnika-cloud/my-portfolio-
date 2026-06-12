@@ -1,0 +1,652 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #0f172a, #334155);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #84b0c084;
+    padding: 15px 10%;
+    color: white;
+    position: fixed;      
+    top: 0;                  
+    left: 0;            
+    width: 100%;         
+    z-index: 9999; 
+    background-color: #052e5186; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;       
+    height: 70px;        
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+
+.navbar {
+    position: fixed;       
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    height: 50px;
+    box-shadow: 0 2px 10px rgba(12, 12, 12, 0.3);
+}
+
+/* --- PAGE ANIMATION --- */
+.page-content {
+    margin-top: 120px;      
+    padding: 20px ;
+    animation: slideIn 0.8s ease-out;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: #ffffff; /* Make all links white by default */
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #00cec9;
+}
+
+/* Home Section Side-by-Side */
+.home-container {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.text-side {
+    flex: 1;
+}
+
+.text-side h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.highlight {
+    color: #6cc8c6; 
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.text-side p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    max-width: 500px;
+    color: #cbd5e1; 
+    line-height: 1.6;
+}
+.text-side p strong {
+    color: #ffffff;
+}
+.btn {
+    padding: 12px 25px;
+    background-color: #3e8e9e;
+    color: #ffffff; 
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #70bab9;
+}
+
+.image-side {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.profile-pic {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #a69d9d; 
+    outline: 5px solid #6ec0be; 
+    outline-offset: 5px;       
+    margin: 10px;    
+}
+
+
+/* The circular LinkedIn icon */
+/* Styling for both LinkedIn and GitHub icons */
+.social-icon {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #00cec9;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00cec9;
+    text-decoration: none;
+    font-size: 1.3rem;
+    transition: 0.3s ease;
+    background: transparent;
+}
+
+/* Glow effect when you hover over either icon */
+.social-icon:hover {
+    background-color: #00cec9;
+    color: #0f172a; 
+    box-shadow: 0 0 15px #00cec9;
+    transform: translateY(-3px);
+}
+
+/* Ensure the container keeps them side-by-side */
+.cta-container {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+    margin-top: 25px;
+}
+
+
+/* Content Pages Styling */
+.page-content {
+    padding: 50px 10%;
+}
+
+.page-content h1 {
+    color: #ffffff;
+    border-left: 5px solid #00cec9;
+    font-size: 1.5rem;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    padding-left: 15px;
+}
+/* This targets all lists inside your cards */
+.card ul {
+    margin-top: 10px;
+    padding-left: 20px; 
+}
+
+.card ul li {
+    color: #cbd5e1; 
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+}
+
+/* Optional: Make the bullets Cyan to match your theme */
+.card ul li::marker {
+    color: #00cec9;
+}
+
+/* Ensure strong text inside lists is white */
+.card ul li strong {
+    color: #ffffff;
+}
+.card {
+   background: #1e293b; 
+    color: #cbd5e1;      
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+.card h3 {
+    color: #00cec9; 
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+.card strong {
+    color: #ffffff; 
+}
+
+/* Add a hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00cec9;
+}
+/* 1. Prevent horizontal scrollbar during animation */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* 1. The Wrapper: This keeps cards side-by-side but aligned to the LEFT */
+.skills-flex-left {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important; 
+    gap: 20px !important;
+    margin-top: 20px !important;
+    width: 100% !important;
+}
+
+/* 2. The Sub-Cards: These are the individual boxes (Programming, Web, etc.) */
+.skill-subcategory {
+    background: #1e293b !important; 
+    padding: 25px !important;
+    border-radius: 15px !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+    
+    /* These lines force the internal text/badges to the left */
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important; 
+    
+    min-width: 280px !important;
+    flex: 0 1 auto !important;
+    transition: 0.3s ease !important;
+}
+
+.skill-subcategory:hover {
+    border-color: #00cec9 !important;
+    transform: translateY(-5px) !important;
+}
+
+/* 3. The Headers inside the sub-cards */
+.skill-subcategory h4 {
+    color: #00cec9 !important; 
+    margin-bottom: 20px !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    width: 100% !important;
+}
+
+/* 4. The Badge/Pill Container */
+.badge-container {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+}
+
+/* 5. The Individual Skill Pills */
+.skill-badge {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: #0f172a !important; 
+    padding: 8px 15px !important;
+    border-radius: 10px !important;
+    font-size: 0.95rem !important;
+    color: #cbd5e1 !important;
+    border: 1px solid rgba(0, 206, 201, 0.2) !important;
+}
+
+/* 2. Create the Slide-In Animation */
+@keyframes slideInPage {
+    0% {
+        transform: translateX(100%); 
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0); 
+        opacity: 1;
+    }
+}
+
+/* 3. Apply the animation to the main content of every page */
+.page-content {
+    animation: slideInPage 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+    will-change: transform, opacity;
+}
+
+/* This makes the cards pop up one after another for a professional look */
+.card {
+    animation: fadeInUp 0.8s ease backwards;
+}
+
+.card:nth-child(1) { animation-delay: 0.2s; }
+.card:nth-child(2) { animation-delay: 0.4s; }
+.card:nth-child(3) { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+    .home-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .image-side {
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+    .profile-pic {
+        width: 100px;
+        height: 100px;
+    }
+    .text-side h1 {
+        font-size: 2rem;
+    }
+}
+
+
+
+/* 1. The Wrapper - Forces the group of cards to the LEFT */
+.cert-grid-left {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important; 
+    gap: 20px !important;
+    margin-top: 20px !important;
+    width: 100% !important;
+}
+
+/* 2. Style for the text inside (if not already handled) */
+.cert-status {
+    text-align: left !important;
+    margin-top: 15px !important;
+    font-size: 0.95rem !important;
+    color: #cbd5e1 !important;
+    width: 100% !important;
+}
+
+.cert-status span {
+    color: #6cc8c6 !important; 
+    font-weight: 500 !important;
+}
+
+/* 3. The View Link Alignment */
+.cert-grid-left .view-link {
+    margin-top: 15px !important;
+    align-self: flex-start !important; 
+    color: #00cec9 !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+}
+
+.cert-grid-left .view-link:hover {
+    text-decoration: underline !important;
+}
+
+
+/* Internship Grid Layout */
+/* 1. The Wrapper - Forces the group of cards to the LEFT */
+.intern-grid-left {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important; 
+    gap: 20px !important;
+    margin-top: 20px !important;
+    width: 100% !important;
+}
+
+/* 2. The Card - Forces internal text and badges to the LEFT */
+.intern-card {
+    background: #1e293b !important;
+    padding: 25px !important;
+    border-radius: 15px !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    
+    /* Force left alignment inside the card */
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important; 
+    
+    min-width: 300px !important;
+    flex: 0 1 auto !important; /* Stops it from stretching */
+    transition: 0.3s ease !important;
+}
+
+.intern-card:hover {
+    border-color: #00cec9 !important;
+    transform: translateY(-5px) !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* 3. Text Alignment */
+.intern-header h4, .intern-header .company {
+    text-align: left !important;
+    width: 100% !important;
+}
+
+/* 4. The List Items Alignment */
+.intern-card ul {
+    text-align: left !important;
+    width: 100% !important;
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin-bottom: 20px !important;
+}
+
+.skill-badge {
+    background: #0f172a;
+    color: #cbd5e1;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    border: 1px solid rgba(0, 206, 201, 0.2);
+    display: flex;
+    align-items: left;
+    gap: 8px;
+}
+
+.skill-badge i {
+    color: #00cec9;
+}
+
+/* Layout for the Hobbies Section */
+.hobbies-grid-horizontal {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+/* Square Hobby Card Styling */
+.hobby-card-square {
+    background: #1e293b; 
+    width: 160px;
+    height: 180px;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    justify-content: flex-start;
+    transition: 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hobby-card-square:hover {
+    transform: translateY(-5px);
+    border-color: #00cec9;
+    background: rgba(0, 206, 201, 0.05);
+}
+
+/* Icon Styling */
+.hobby-icon {
+    font-size: 2rem;
+    color: #cbd5e1; 
+    margin-bottom: 20px;
+}
+
+/* Specific icon colors to match image highlights if desired */
+.hobby-card-square:nth-child(1) .hobby-icon { color: #a1a1a1; } 
+.hobby-card-square:nth-child(2) .hobby-icon { color: #8ecae6; } 
+.hobby-card-square:nth-child(3) .hobby-icon { color: #ffb703; } 
+
+/* Text Styling */
+.hobby-card-square p {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    text-align: left;
+}
+/* Styling for icons inside Education headings */
+.education-icon {
+    color: #00cec9; 
+    margin-right: 15px; 
+    vertical-align: middle; 
+}
+
+/* Base style for all education icons (spacing and size) */
+.education-icon {
+    margin-right: 15px;
+    font-size: 1.6rem;
+    vertical-align: middle;
+}
+
+/* Specific colors for each level */
+.icon-btech {
+    color: #00d2ff; 
+}
+
+.icon-inter {
+    color: #b6d5d5; 
+}
+
+.icon-school {
+    color: #fab1a0; 
+}
+
+.card h3 {
+    color: #00cec9; 
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Grid to put info and form side-by-side */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+/* Info Cards on the Left */
+.contact-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #00cec9; 
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateX(10px);
+    background: #243147;
+}
+
+.contact-card .label {
+    color: #00cec9;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.contact-card .value {
+    color: #ffffff;
+    font-size: 1.1rem;
+}
+
+/* Form Styling on the Right */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    background: #1e293b;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    border-color: #00cec9;
+    box-shadow: 0 0 10px rgba(0, 206, 201, 0.2);
+}
+
+/* Send Button */
+.send-btn {
+    background-color: #00cec9;
+    color: #0f172a;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.send-btn:hover {
+    background-color: #01b8b5;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 206, 201, 0.3);
+}
+
+/* Mobile Responsive */
+@media (max-width: 850px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
